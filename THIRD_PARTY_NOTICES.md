@@ -66,3 +66,5 @@ configuration allows the commands, with a fresh read before each command;
 the positions are read only (presets only, never a free position); the
 foot warming and the core climate are read only; the foundation, lights and
 climate are read every 5 minutes; "in bed" and "out of bed" scene triggers.
+
+SleepIQ, Sleep Number and their logos are trademarks of SNBR Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by SNBR Inc. or Sleep Number.

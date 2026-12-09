@@ -193,3 +193,4 @@ up to date at the end of every milestone.
 - **Not checked here (PIPELINE step 1, main session)**: duplicates in the
   store, the core and the forum were checked when the batch was reserved
   (post #241). No Docker on this PC: the image was not built locally.
+- Logo (2026-12-09): forbidden. https://www.sleepnumber.com/pages/legal-notices (Trademark Information): the logos are trademarks of Sleep Number, no licence, no use without prior written permission. Owner SNBR Inc. read in the same page.

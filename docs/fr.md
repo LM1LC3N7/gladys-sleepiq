@@ -163,3 +163,5 @@ Porté depuis [asyncsleepiq](https://github.com/kbickar/asyncsleepiq) (Keilin
 Bickar, MIT) et
 l'[intégration SleepIQ de Home Assistant](https://github.com/home-assistant/core/tree/dev/homeassistant/components/sleepiq)
 (Apache-2.0). Licence Apache-2.0.
+
+SleepIQ, Sleep Number et leurs logos sont des marques de SNBR Inc. Cette intégration est non officielle, sans lien avec SNBR Inc. ni avec Sleep Number, et non approuvée par eux.
